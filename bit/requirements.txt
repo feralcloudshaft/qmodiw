@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# BIT与主系统使用同一个审核后的锁定清单；路径相对于本文件。
+# 版本: 5.0 (2026-09-15)
+-r ../requirements.txt

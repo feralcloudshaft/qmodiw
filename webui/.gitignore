@@ -1,0 +1,27 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# 虚拟环境与运行期数据（计划报告 4.2）
+.venv-*/
+var/
+backup/
+# 引擎模式的运行目录（DMR_VAR_DIR=var-engine 等）与引擎账本在线备份（backup-engine/）
+var-*/
+backup-*/
+.nicegui/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+# 账本与运行产物
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.pid
+*.log
+*.out
+*.out.*
+.env
+.env.*
+!.env.example
+docs/acceptance/
+docs/plans/
